@@ -1,0 +1,9 @@
+{
+	"appId": "fr.gazettefamille.app",
+	"appName": "La Gazette",
+	"webDir": "dist",
+	"ios": {
+		"contentInset": "always"
+	},
+	"packageClassList": []
+}
